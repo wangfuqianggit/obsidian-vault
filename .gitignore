@@ -1,0 +1,22 @@
+# Obsidian internal
+.obsidian/
+
+# Sync conflicts
+*.sync-conflict-*
+
+# Weread cache
+.weread-cache/
+
+# Processing log
+.processing-log.md
+
+# Plugin debug logs
+*.obsync-debug.log
+
+# Local state
+local-state.json
+shoujidiannao-log.json
+
+# Desktop files not part of vault
+*.docx
+*.pptx
